@@ -1,0 +1,7 @@
+70 Q0 540 1 2.741310 run_whitespace_vsm
+71 Q0 304 1 1.489795 run_whitespace_vsm
+71 Q0 572 2 1.466110 run_whitespace_vsm
+71 Q0 329 3 1.429841 run_whitespace_vsm
+71 Q0 25 4 1.426141 run_whitespace_vsm
+185 Q0 856 1 2.849196 run_whitespace_vsm
+185 Q0 857 2 2.603427 run_whitespace_vsm

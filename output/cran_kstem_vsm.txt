@@ -1,0 +1,15 @@
+15 Q0 462 1 2.811546 run_kstem_vsm
+70 Q0 540 1 2.410546 run_kstem_vsm
+70 Q0 62 2 2.139182 run_kstem_vsm
+71 Q0 540 1 2.261401 run_kstem_vsm
+71 Q0 572 2 1.573004 run_kstem_vsm
+71 Q0 329 3 1.443322 run_kstem_vsm
+71 Q0 304 4 1.417047 run_kstem_vsm
+71 Q0 25 5 1.304618 run_kstem_vsm
+106 Q0 1040 1 0.966285 run_kstem_vsm
+133 Q0 1019 1 1.624277 run_kstem_vsm
+185 Q0 856 1 3.323212 run_kstem_vsm
+185 Q0 857 2 3.014336 run_kstem_vsm
+193 Q0 730 1 2.999727 run_kstem_vsm
+193 Q0 733 2 2.737814 run_kstem_vsm
+193 Q0 734 3 2.397491 run_kstem_vsm

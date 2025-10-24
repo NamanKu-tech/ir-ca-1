@@ -1,0 +1,7 @@
+70 Q0 540 1 2.648055 run_standard_vsm
+71 Q0 572 1 1.462375 run_standard_vsm
+71 Q0 304 2 1.288380 run_standard_vsm
+71 Q0 329 3 1.263237 run_standard_vsm
+71 Q0 25 4 1.237085 run_standard_vsm
+185 Q0 856 1 2.664820 run_standard_vsm
+185 Q0 857 2 2.391268 run_standard_vsm

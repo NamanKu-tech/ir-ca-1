@@ -1,0 +1,8 @@
+70 Q0 540 1 7.828175 run_stop_bm25
+71 Q0 540 1 6.589055 run_stop_bm25
+71 Q0 572 2 5.282836 run_stop_bm25
+71 Q0 304 3 4.697609 run_stop_bm25
+71 Q0 329 4 4.642549 run_stop_bm25
+71 Q0 25 5 4.443571 run_stop_bm25
+185 Q0 856 1 9.132305 run_stop_bm25
+185 Q0 857 2 8.438722 run_stop_bm25

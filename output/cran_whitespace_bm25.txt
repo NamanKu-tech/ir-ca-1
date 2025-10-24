@@ -1,0 +1,7 @@
+70 Q0 540 1 7.863253 run_whitespace_bm25
+71 Q0 304 1 5.129877 run_whitespace_bm25
+71 Q0 25 2 4.944925 run_whitespace_bm25
+71 Q0 329 3 4.895746 run_whitespace_bm25
+71 Q0 572 4 4.694420 run_whitespace_bm25
+185 Q0 856 1 9.513426 run_whitespace_bm25
+185 Q0 857 2 8.882393 run_whitespace_bm25

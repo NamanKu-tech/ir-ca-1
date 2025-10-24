@@ -1,0 +1,7 @@
+70 Q0 540 1 7.934471 run_simple_bm25
+71 Q0 572 1 5.719393 run_simple_bm25
+71 Q0 304 2 4.985651 run_simple_bm25
+71 Q0 329 3 4.858290 run_simple_bm25
+71 Q0 25 4 4.808650 run_simple_bm25
+185 Q0 856 1 9.458591 run_simple_bm25
+185 Q0 857 2 8.815165 run_simple_bm25

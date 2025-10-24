@@ -1,0 +1,8 @@
+70 Q0 540 1 2.634528 run_stop_vsm
+71 Q0 540 1 2.285338 run_stop_vsm
+71 Q0 572 2 1.593010 run_stop_vsm
+71 Q0 329 3 1.461209 run_stop_vsm
+71 Q0 304 4 1.440464 run_stop_vsm
+71 Q0 25 5 1.320493 run_stop_vsm
+185 Q0 856 1 3.200708 run_stop_vsm
+185 Q0 857 2 2.793666 run_stop_vsm
